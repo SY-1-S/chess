@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ходи шахових фігур</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Ходи шахових фігур</h1>
+    <div class="controls">
+        <label>Фігура:
+            <select id="piece">
+                <option value="king">Король</option>
+                <option value="queen">Ферзь</option>
+                <option value="rook">Тура</option>
+                <option value="bishop">Слон</option>
+                <option value="knight">Кінь</option>
+                <option value="pawn">Пішак</option>
+            </select>
+        </label>
+        <label>Колір:
+            <select id="color">
+                <option value="white">Білий</option>
+                <option value="black">Чорний</option>
+            </select>
+        </label>
+    </div>
+    <div id="board"></div>
+    <p id="info">Оберіть фігуру та натисніть на клітину.</p>
+    <script src="script.js"></script>
+</body>
+</html>
